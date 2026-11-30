@@ -1,27 +1,55 @@
 # 👋 Redoop Inc
 
-**Redoop Inc** is a big data & AI infrastructure company based in Beijing, China. 
-We build and maintain open-source tooling for big data clusters, cloud-native platforms, 
-and AI/LLM inference — including custom silicon workloads on RISC-V.
+**Redoop Inc** is a big data & AI infrastructure company based in Beijing, China.
+We build open-source tooling for big data clusters, cloud-native platforms and AI/LLM inference,
+and we design open-silicon accelerators — including custom RISC-V silicon for edge LLM workloads.
+
+> This organization hosts **original projects only**. Upstream dependencies are consumed directly
+> from their own repositories; mirror forks are intentionally not kept here.
 
 ---
 
 ## 🚀 Recent
 
-- **[xiangshan-vdot](https://github.com/redoop/xiangshan-vdot)** — a custom RISC-V vector dot-product instruction (`vdot.vv` / Xkhmvdot) 
-  for edge LLM inference on the XiangShan Kunminghu V2 processor. 12.7x fewer GEMM instructions, 
+- **[xiangshan-vdot](https://github.com/redoop/xiangshan-vdot)** — a custom RISC-V vector dot-product instruction (`vdot.vv` / Xkhmvdot)
+  for edge LLM inference on the XiangShan Kunminghu V2 processor. 12.7x fewer GEMM instructions,
   three-way golden verification (NEMU / Spike / RTL), and a full toolchain (LLVM MC, intrinsics, GEMM kernels).
+- **[riscv-bitnet-accelerator](https://github.com/redoop/riscv-bitnet-accelerator)** — a RISC-V AI accelerator SoC with a
+  multiplier-free BitNet architecture: PicoRV32 core plus dual accelerators (~6.4 GOPS).
+- **[PhiloChip](https://github.com/redoop/PhiloChip)** — philosophy-inspired CPU architectures, from I Ching to OISC.
 
 ## 🧱 Data & Cloud Infrastructure
 
 | Area | Projects |
 | --- | --- |
-| Hadoop ecosystem | [bigtop](https://github.com/redoop/bigtop), [ambari](https://github.com/redoop/ambari), [ranger](https://github.com/redoop/ranger), [redoop-bigtop](https://github.com/redoop/redoop-bigtop) |
-| Cloud-native clusters | [CloudEon](https://github.com/redoop/CloudEon) (big data on Kubernetes), [CronHub](https://github.com/redoop/CronHub) |
-| Databases | [OceanBase](https://github.com/redoop/oceanbase), [antsdb](https://github.com/redoop/antsdb), [ClickBench](https://github.com/redoop/ClickBench) |
-| AI / LLM | [Firefly](https://github.com/redoop/Firefly) (Chinese dialogue LLM), [DB-GPT](https://github.com/redoop/DB-GPT), [so-vits-svc](https://github.com/redoop/so-vits-svc) |
-| Storage / Tuning | [leveldb](https://github.com/redoop/leveldb), [leveldbjni](https://github.com/redoop/leveldbjni), [spec](https://github.com/redoop/spec) |
-| Internal tooling | [data-manager](https://github.com/redoop/data-manager), [ComETL](https://github.com/redoop/ComETL), [ServiceMaker](https://github.com/redoop/ServiceMaker) |
+| Big data packaging | [redoop-bigtop](https://github.com/redoop/redoop-bigtop) (Apache BigTop for Redoop), [bigtop-hadoop](https://github.com/redoop/bigtop-hadoop) |
+| Cluster services | [ServiceMaker](https://github.com/redoop/ServiceMaker) (service components on Apache Ambari), [spec](https://github.com/redoop/spec) (Hadoop compression acceleration libs) |
+| Operations | [cdh-health-inspector](https://github.com/redoop/cdh-health-inspector), [CRH-dev](https://github.com/redoop/CRH-dev) |
+
+## ⚙️ AI & Developer Tooling
+
+| Area | Projects |
+| --- | --- |
+| LLM inference | [cLLM](https://github.com/redoop/cLLM) — C++ rewrite of xLLM for higher throughput and better resource utilization |
+| Agent kernels | [dsh-rs](https://github.com/redoop/dsh-rs) (Rust port of DeepSeek Harness), [cordis-rust](https://github.com/redoop/cordis-rust) (everything-is-a-plugin kernel) |
+| Tooling | [dsh-plugin-web-search-searxng](https://github.com/redoop/dsh-plugin-web-search-searxng) (SearXNG search provider for DSH), [rust-claude-code](https://github.com/redoop/rust-claude-code) (Rust CLI coding assistant) |
+
+## 🔬 Open Silicon
+
+| Area | Projects |
+| --- | --- |
+| RISC-V & AI accelerators | [xiangshan-vdot](https://github.com/redoop/xiangshan-vdot), [riscv-bitnet-accelerator](https://github.com/redoop/riscv-bitnet-accelerator), [BitNetOnChip](https://github.com/redoop/BitNetOnChip), [redoop-riscv-ai-accelerator-top](https://github.com/redoop/redoop-riscv-ai-accelerator-top) |
+| Classic CPUs | [my6502](https://github.com/redoop/my6502), [my8086](https://github.com/redoop/my8086), [m3-103-fpga](https://github.com/redoop/m3-103-fpga) (1958 М-3 replica) |
+| MCU / SoC | [stm32-mcu](https://github.com/redoop/stm32-mcu) (tape-out ready, open EDA), [ecos-top](https://github.com/redoop/ecos-top), [pidansoc](https://github.com/redoop/pidansoc) |
+| Wireless PHY | [wifi-chip](https://github.com/redoop/wifi-chip) (802.11a/g OFDM), [ble-chip](https://github.com/redoop/ble-chip) (LE 1M PHY + Link Layer), [uwb-chip](https://github.com/redoop/uwb-chip) (802.15.4a/4z HRP), [lora-rf-chip](https://github.com/redoop/lora-rf-chip) |
+| Sensors & crypto | [temp-sensor-chip](https://github.com/redoop/temp-sensor-chip) (TS130 on SkyWater 130nm), [btc-miner-chip](https://github.com/redoop/btc-miner-chip) (SHA-256d) |
+| Quantum | [qpu-chip](https://github.com/redoop/qpu-chip) (QPU front-end + QEC decoding accelerator) |
+
+## 🌐 Websites
+
+- Company: [www.redoop.com](https://github.com/redoop/www.redoop.com) · [www-next](https://github.com/redoop/www-next)
+- Community: [www.redoop.org](https://github.com/redoop/www.redoop.org) · [community](https://github.com/redoop/community)
+- Docs: [enterprise.redoop.com](https://github.com/redoop/enterprise.redoop.com) · [docs.redoop.com](https://github.com/redoop/docs.redoop.com)
 
 ## 🔗 Links
 
