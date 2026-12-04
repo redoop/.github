@@ -1,61 +1,56 @@
 # 👋 Redoop Inc
 
 **Redoop Inc** is a big data & AI infrastructure company based in Beijing, China.
-We build open-source tooling for big data clusters, cloud-native platforms and AI/LLM inference,
-and we design open-silicon accelerators — including custom RISC-V silicon for edge LLM workloads.
+We build open-source tooling for big data clusters and cloud-native platforms.
 
 > This organization hosts **original projects only**. Upstream dependencies are consumed directly
 > from their own repositories; mirror forks are intentionally not kept here.
 
----
+## 🗂 Where our code lives
 
-## 🚀 Recent
+| Organization | Scope |
+| --- | --- |
+| [redoop](https://github.com/redoop) | Big data & cluster infrastructure, company and community websites |
+| [OneDayOneApp](https://github.com/OneDayOneApp) | Open silicon: RISC-V & AI accelerators, wireless PHY, MCU/SoC, classic CPU replicas, sensor/crypto ASICs |
 
-- **[xiangshan-vdot](https://github.com/redoop/xiangshan-vdot)** — a custom RISC-V vector dot-product instruction (`vdot.vv` / Xkhmvdot)
-  for edge LLM inference on the XiangShan Kunminghu V2 processor. 12.7x fewer GEMM instructions,
-  three-way golden verification (NEMU / Spike / RTL), and a full toolchain (LLVM MC, intrinsics, GEMM kernels).
-- **[riscv-bitnet-accelerator](https://github.com/redoop/riscv-bitnet-accelerator)** — a RISC-V AI accelerator SoC with a
-  multiplier-free BitNet architecture: PicoRV32 core plus dual accelerators (~6.4 GOPS).
-- **[PhiloChip](https://github.com/redoop/PhiloChip)** — philosophy-inspired CPU architectures, from I Ching to OISC.
-
-## 🧱 Data & Cloud Infrastructure
+## 🧱 Data & Cluster Infrastructure
 
 | Area | Projects |
 | --- | --- |
-| Big data packaging | [redoop-bigtop](https://github.com/redoop/redoop-bigtop) (Apache BigTop for Redoop), [bigtop-hadoop](https://github.com/redoop/bigtop-hadoop) |
-| Cluster services | [ServiceMaker](https://github.com/redoop/ServiceMaker) (service components on Apache Ambari), [spec](https://github.com/redoop/spec) (Hadoop compression acceleration libs) |
-| Operations | [cdh-health-inspector](https://github.com/redoop/cdh-health-inspector), [CRH-dev](https://github.com/redoop/CRH-dev) |
-
-## ⚙️ AI & Developer Tooling
-
-| Area | Projects |
-| --- | --- |
-| LLM inference | [cLLM](https://github.com/redoop/cLLM) — C++ rewrite of xLLM for higher throughput and better resource utilization |
-| Agent kernels | [dsh-rs](https://github.com/redoop/dsh-rs) (Rust port of DeepSeek Harness), [cordis-rust](https://github.com/redoop/cordis-rust) (everything-is-a-plugin kernel) |
-| Tooling | [dsh-plugin-web-search-searxng](https://github.com/redoop/dsh-plugin-web-search-searxng) (SearXNG search provider for DSH), [rust-claude-code](https://github.com/redoop/rust-claude-code) (Rust CLI coding assistant) |
-
-## 🔬 Open Silicon
-
-| Area | Projects |
-| --- | --- |
-| RISC-V & AI accelerators | [xiangshan-vdot](https://github.com/redoop/xiangshan-vdot), [riscv-bitnet-accelerator](https://github.com/redoop/riscv-bitnet-accelerator), [BitNetOnChip](https://github.com/redoop/BitNetOnChip), [redoop-riscv-ai-accelerator-top](https://github.com/redoop/redoop-riscv-ai-accelerator-top) |
-| Classic CPUs | [my6502](https://github.com/redoop/my6502), [my8086](https://github.com/redoop/my8086), [m3-103-fpga](https://github.com/redoop/m3-103-fpga) (1958 М-3 replica) |
-| MCU / SoC | [stm32-mcu](https://github.com/redoop/stm32-mcu) (tape-out ready, open EDA), [ecos-top](https://github.com/redoop/ecos-top), [pidansoc](https://github.com/redoop/pidansoc) |
-| Wireless PHY | [wifi-chip](https://github.com/redoop/wifi-chip) (802.11a/g OFDM), [ble-chip](https://github.com/redoop/ble-chip) (LE 1M PHY + Link Layer), [uwb-chip](https://github.com/redoop/uwb-chip) (802.15.4a/4z HRP), [lora-rf-chip](https://github.com/redoop/lora-rf-chip) |
-| Sensors & crypto | [temp-sensor-chip](https://github.com/redoop/temp-sensor-chip) (TS130 on SkyWater 130nm), [btc-miner-chip](https://github.com/redoop/btc-miner-chip) (SHA-256d) |
-| Quantum | [qpu-chip](https://github.com/redoop/qpu-chip) (QPU front-end + QEC decoding accelerator) |
+| Big data packaging | [redoop-bigtop](https://github.com/redoop/redoop-bigtop) — Apache BigTop for Redoop |
+| Workflow scheduling | Apache DolphinScheduler (in-house deployment, private repository) |
+| History | CDH health inspection, CRH cluster services and Hadoop packaging used to live here; these repositories have been retired. |
 
 ## 🌐 Websites
 
-- Company: [www.redoop.com](https://github.com/redoop/www.redoop.com) · [www-next](https://github.com/redoop/www-next)
-- Community: [www.redoop.org](https://github.com/redoop/www.redoop.org) · [community](https://github.com/redoop/community)
-- Docs: [enterprise.redoop.com](https://github.com/redoop/enterprise.redoop.com) · [docs.redoop.com](https://github.com/redoop/docs.redoop.com)
+| Site | Repository |
+| --- | --- |
+| [www.redoop.com](https://www.redoop.com) | [www-next](https://github.com/redoop/www-next) (Next.js static export) · [www.redoop.com](https://github.com/redoop/www.redoop.com) (legacy site, `www4`) |
+| [www.redoop.org](https://www.redoop.org) | [www.redoop.org](https://github.com/redoop/www.redoop.org) (community) |
+| [enterprise.redoop.com](https://enterprise.redoop.com) | [enterprise.redoop.com](https://github.com/redoop/enterprise.redoop.com) (enterprise docs) |
+
+## 🔬 Open Silicon
+
+Our open-silicon portfolio lives at **[OneDayOneApp](https://github.com/OneDayOneApp)** — from
+RISC-V AI accelerators and wireless digital basebands to tape-out ready MCUs, classic CPU replicas
+and sensor ASICs, all built with fully open-source EDA flows.
+
+| Area | Projects |
+| --- | --- |
+| RISC-V & AI accelerators | [riscv-bitnet-accelerator](https://github.com/OneDayOneApp/riscv-bitnet-accelerator) · [xiangshan-vdot](https://github.com/OneDayOneApp/xiangshan-vdot) · [redoop-riscv-ai-accelerator-top](https://github.com/OneDayOneApp/redoop-riscv-ai-accelerator-top) |
+| Wireless PHY | [wifi-chip](https://github.com/OneDayOneApp/wifi-chip) · [ble-chip](https://github.com/OneDayOneApp/ble-chip) · [uwb-chip](https://github.com/OneDayOneApp/uwb-chip) · [lora-rf-chip](https://github.com/OneDayOneApp/lora-rf-chip) |
+| MCU / SoC | [stm32-mcu](https://github.com/OneDayOneApp/stm32-mcu) · [pidansoc](https://github.com/OneDayOneApp/pidansoc) · [ecos-top](https://github.com/OneDayOneApp/ecos-top) |
+| Classic CPUs | [my6502](https://github.com/OneDayOneApp/my6502) · [my8086](https://github.com/OneDayOneApp/my8086) · [m3-103-fpga](https://github.com/OneDayOneApp/m3-103-fpga) |
+| Sensors, crypto & quantum | [temp-sensor-chip](https://github.com/OneDayOneApp/temp-sensor-chip) · [btc-miner-chip](https://github.com/OneDayOneApp/btc-miner-chip) · [qpu-chip](https://github.com/OneDayOneApp/qpu-chip) |
+
+[See all open-silicon projects →](https://github.com/OneDayOneApp)
 
 ## 🔗 Links
 
 - Website: [www.redoop.com](https://www.redoop.com)
 - Community: [www.redoop.org](https://www.redoop.org)
 - Enterprise docs: [enterprise.redoop.com](https://enterprise.redoop.com)
+- Open silicon: [github.com/OneDayOneApp](https://github.com/OneDayOneApp)
 
 ---
 
