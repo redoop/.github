@@ -12,6 +12,8 @@ We build open-source tooling for big data clusters and cloud-native platforms.
 | --- | --- |
 | [redoop](https://github.com/redoop) | Big data & cluster infrastructure, company and community websites |
 | [Open Silicon](https://github.com/opensiliconlabs) | Open silicon: RISC-V & AI accelerators, wireless PHY, MCU/SoC, classic CPU replicas, sensor/crypto ASICs |
+| [opendeepinfra](https://github.com/opendeepinfra) | AI infrastructure & GPU compute: HAI Platform, HAMi, GPUStack, TileLang, 3FS and model gateways (mostly curated upstream forks) |
+| [openbaofeng](https://github.com/openbaofeng) | Hadoop / Hive era tooling and its maintained forks: CronHub, easyhadoop, phpHiveAdmin, phphbaseadmin, ComETL |
 
 ## 🧱 Data & Cluster Infrastructure
 
@@ -44,6 +46,8 @@ so it stays in sync with the repositories that actually live there.
 - Community: [www.redoop.org](https://www.redoop.org)
 - Enterprise docs: [enterprise.redoop.com](https://enterprise.redoop.com)
 - Open silicon: [github.com/opensiliconlabs](https://github.com/opensiliconlabs)
+- AI infrastructure & GPU compute: [github.com/opendeepinfra](https://github.com/opendeepinfra)
+- Hadoop / Hive era tooling: [github.com/openbaofeng](https://github.com/openbaofeng)
 
 ---
 
