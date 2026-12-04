@@ -37,10 +37,10 @@ and sensor ASICs, all built with fully open-source EDA flows.
 
 | Area | Projects |
 | --- | --- |
-| RISC-V & AI accelerators | [riscv-bitnet-accelerator](https://github.com/opensiliconlabs/riscv-bitnet-accelerator) · [xiangshan-vdot](https://github.com/opensiliconlabs/xiangshan-vdot) · [redoop-riscv-ai-accelerator-top](https://github.com/opensiliconlabs/redoop-riscv-ai-accelerator-top) |
+| RISC-V & AI accelerators | [riscv-bitnet-accelerator](https://github.com/opensiliconlabs/riscv-bitnet-accelerator) · [xiangshan-vdot](https://github.com/opensiliconlabs/xiangshan-vdot) · [redoop-riscv-ai-accelerator-top](https://github.com/opensiliconlabs/redoop-riscv-ai-accelerator-top) · [BitNetOnChip](https://github.com/opensiliconlabs/BitNetOnChip) |
 | Wireless PHY | [wifi-chip](https://github.com/opensiliconlabs/wifi-chip) · [ble-chip](https://github.com/opensiliconlabs/ble-chip) · [uwb-chip](https://github.com/opensiliconlabs/uwb-chip) · [lora-rf-chip](https://github.com/opensiliconlabs/lora-rf-chip) |
 | MCU / SoC | [stm32-mcu](https://github.com/opensiliconlabs/stm32-mcu) · [pidansoc](https://github.com/opensiliconlabs/pidansoc) · [ecos-top](https://github.com/opensiliconlabs/ecos-top) |
-| Classic CPUs | [my6502](https://github.com/opensiliconlabs/my6502) · [my8086](https://github.com/opensiliconlabs/my8086) · [m3-103-fpga](https://github.com/opensiliconlabs/m3-103-fpga) |
+| Classic CPUs | [my6502](https://github.com/opensiliconlabs/my6502) · [my8086](https://github.com/opensiliconlabs/my8086) · [m3-103-fpga](https://github.com/opensiliconlabs/m3-103-fpga) · [Open6502](https://github.com/opensiliconlabs/Open6502) · [openx86](https://github.com/opensiliconlabs/openx86) · [PhiloChip](https://github.com/opensiliconlabs/PhiloChip) |
 | Sensors, crypto & quantum | [temp-sensor-chip](https://github.com/opensiliconlabs/temp-sensor-chip) · [btc-miner-chip](https://github.com/opensiliconlabs/btc-miner-chip) · [qpu-chip](https://github.com/opensiliconlabs/qpu-chip) |
 
 [See all open-silicon projects →](https://github.com/opensiliconlabs)
