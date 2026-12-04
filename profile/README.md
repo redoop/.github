@@ -25,7 +25,7 @@ We build open-source tooling for big data clusters and cloud-native platforms.
 
 | Site | Repository |
 | --- | --- |
-| [www.redoop.com](https://www.redoop.com) | [www-next](https://github.com/redoop/www-next) (Next.js static export) · [www.redoop.com](https://github.com/redoop/www.redoop.com) (legacy site, `www4`) |
+| [www.redoop.com](https://www.redoop.com) | [www.redoop.com](https://github.com/redoop/www.redoop.com) — Next.js static export on branch [`www-next`](https://github.com/redoop/www.redoop.com/tree/www-next); legacy HTML site archived on `main` (`www4`) |
 | [www.redoop.org](https://www.redoop.org) | [www.redoop.org](https://github.com/redoop/www.redoop.org) (community) |
 | [enterprise.redoop.com](https://enterprise.redoop.com) | [enterprise.redoop.com](https://github.com/redoop/enterprise.redoop.com) (enterprise docs) |
 
